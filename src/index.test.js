@@ -114,6 +114,8 @@ describe('verb tense test cases', () => {
     'Include masked bank account number for plaid',
     'Increment the vcc available on available settlement',
     'Lint code',
+    'Offboard deprecated partner integrations',
+    'Onboard new partner integrations',
     'Open viban feature to all ESA countries',
     'Parse request body when using Basic Authentication',
     'Re-block users from OFAC countries',
